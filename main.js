@@ -73,6 +73,13 @@ function createPhotoImage(photo, alt, options = {}) {
     const img = document.createElement('img');
     const url = file => `photos-optimized/${file}?v=${photo.version}`;
     const full = url(photo.optimized);
+    const mobile = photo.variants.find(v => v.width === 720);
+    if (mobile) {
+        const source = document.createElement('source');
+        source.media = '(max-width: 480px)';
+        source.srcset = url(mobile.file);
+        picture.appendChild(source);
+    }
     img.sizes = options.home
         ? '(max-width: 480px) 100vw, (max-width: 768px) 50vw, min(33.33vw, 467px)'
         : '(max-width: 768px) calc(100vw - 2rem), min(calc(50vw - 154px), 550px)';
@@ -122,7 +129,7 @@ function renderHomeGallery() {
         }
 
         const img = createPhotoImage(photo, `VOOYA photography work from ${project.titleEn}`, {
-            home: true, fetchPriority: index < 3 ? 'high' : ''
+            home: true, fetchPriority: index === 0 || (index < 3 && !window.matchMedia('(max-width: 480px)').matches) ? 'high' : ''
         });
         homeGallery.appendChild(img);
     });

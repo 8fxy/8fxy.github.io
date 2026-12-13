@@ -11,6 +11,10 @@ const photoManifest = {
                     "file": "floating/01-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/01-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/01-960.webp"
                 }
@@ -26,6 +30,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/02-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/02-720.webp"
                 },
                 {
                     "width": 960,
@@ -45,6 +53,10 @@ const photoManifest = {
                     "file": "floating/03-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/03-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/03-960.webp"
                 }
@@ -60,6 +72,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/04-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/04-720.webp"
                 },
                 {
                     "width": 960,
@@ -79,6 +95,10 @@ const photoManifest = {
                     "file": "floating/05-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/05-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/05-960.webp"
                 }
@@ -94,6 +114,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/06-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/06-720.webp"
                 },
                 {
                     "width": 960,
@@ -113,6 +137,10 @@ const photoManifest = {
                     "file": "floating/07-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/07-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/07-960.webp"
                 }
@@ -128,6 +156,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/08-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/08-720.webp"
                 },
                 {
                     "width": 960,
@@ -147,6 +179,10 @@ const photoManifest = {
                     "file": "floating/09-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/09-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/09-960.webp"
                 }
@@ -162,6 +198,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/10-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/10-720.webp"
                 },
                 {
                     "width": 960,
@@ -181,6 +221,10 @@ const photoManifest = {
                     "file": "floating/11-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/11-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/11-960.webp"
                 }
@@ -196,6 +240,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/12-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/12-720.webp"
                 },
                 {
                     "width": 960,
@@ -215,6 +263,10 @@ const photoManifest = {
                     "file": "floating/13-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/13-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/13-960.webp"
                 }
@@ -230,6 +282,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/14-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/14-720.webp"
                 },
                 {
                     "width": 960,
@@ -249,6 +305,10 @@ const photoManifest = {
                     "file": "floating/15-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/15-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/15-960.webp"
                 }
@@ -264,6 +324,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/16-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/16-720.webp"
                 },
                 {
                     "width": 960,
@@ -283,6 +347,10 @@ const photoManifest = {
                     "file": "floating/17-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/17-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/17-960.webp"
                 }
@@ -298,6 +366,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/18-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/18-720.webp"
                 },
                 {
                     "width": 960,
@@ -317,6 +389,10 @@ const photoManifest = {
                     "file": "floating/19-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/19-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/19-960.webp"
                 }
@@ -332,6 +408,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/20-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/20-720.webp"
                 },
                 {
                     "width": 960,
@@ -351,6 +431,10 @@ const photoManifest = {
                     "file": "floating/21-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/21-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/21-960.webp"
                 }
@@ -366,6 +450,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/22-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/22-720.webp"
                 },
                 {
                     "width": 960,
@@ -385,6 +473,10 @@ const photoManifest = {
                     "file": "floating/23-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/23-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/23-960.webp"
                 }
@@ -400,6 +492,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/24-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/24-720.webp"
                 },
                 {
                     "width": 960,
@@ -419,6 +515,10 @@ const photoManifest = {
                     "file": "floating/25-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/25-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/25-960.webp"
                 }
@@ -434,6 +534,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/26-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/26-720.webp"
                 },
                 {
                     "width": 960,
@@ -453,6 +557,10 @@ const photoManifest = {
                     "file": "floating/27-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/27-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/27-960.webp"
                 }
@@ -468,6 +576,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/28-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/28-720.webp"
                 },
                 {
                     "width": 960,
@@ -487,6 +599,10 @@ const photoManifest = {
                     "file": "floating/29-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/29-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/29-960.webp"
                 }
@@ -502,6 +618,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/30-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/30-720.webp"
                 },
                 {
                     "width": 960,
@@ -521,6 +641,10 @@ const photoManifest = {
                     "file": "floating/31-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/31-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/31-960.webp"
                 }
@@ -536,6 +660,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/32-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/32-720.webp"
                 },
                 {
                     "width": 960,
@@ -555,6 +683,10 @@ const photoManifest = {
                     "file": "floating/33-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/33-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/33-960.webp"
                 }
@@ -570,6 +702,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/34-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/34-720.webp"
                 },
                 {
                     "width": 960,
@@ -589,6 +725,10 @@ const photoManifest = {
                     "file": "floating/35-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/35-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/35-960.webp"
                 }
@@ -604,6 +744,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/36-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/36-720.webp"
                 },
                 {
                     "width": 960,
@@ -623,6 +767,10 @@ const photoManifest = {
                     "file": "floating/37-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/37-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/37-960.webp"
                 }
@@ -638,6 +786,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/38-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/38-720.webp"
                 },
                 {
                     "width": 960,
@@ -657,6 +809,10 @@ const photoManifest = {
                     "file": "floating/39-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/39-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/39-960.webp"
                 }
@@ -672,6 +828,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/40-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/40-720.webp"
                 },
                 {
                     "width": 960,
@@ -691,6 +851,10 @@ const photoManifest = {
                     "file": "floating/41-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/41-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/41-960.webp"
                 }
@@ -706,6 +870,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/42-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/42-720.webp"
                 },
                 {
                     "width": 960,
@@ -725,6 +893,10 @@ const photoManifest = {
                     "file": "floating/43-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/43-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/43-960.webp"
                 }
@@ -740,6 +912,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/44-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/44-720.webp"
                 },
                 {
                     "width": 960,
@@ -759,6 +935,10 @@ const photoManifest = {
                     "file": "floating/45-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/45-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/45-960.webp"
                 }
@@ -774,6 +954,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/46-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/46-720.webp"
                 },
                 {
                     "width": 960,
@@ -793,6 +977,10 @@ const photoManifest = {
                     "file": "floating/47-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/47-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/47-960.webp"
                 }
@@ -808,6 +996,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/48-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/48-720.webp"
                 },
                 {
                     "width": 960,
@@ -827,6 +1019,10 @@ const photoManifest = {
                     "file": "floating/49-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/49-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/49-960.webp"
                 }
@@ -842,6 +1038,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/50-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/50-720.webp"
                 },
                 {
                     "width": 960,
@@ -861,6 +1061,10 @@ const photoManifest = {
                     "file": "floating/51-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/51-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/51-960.webp"
                 }
@@ -876,6 +1080,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/52-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/52-720.webp"
                 },
                 {
                     "width": 960,
@@ -895,6 +1103,10 @@ const photoManifest = {
                     "file": "floating/53-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/53-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/53-960.webp"
                 }
@@ -910,6 +1122,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/54-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/54-720.webp"
                 },
                 {
                     "width": 960,
@@ -929,6 +1145,10 @@ const photoManifest = {
                     "file": "floating/55-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/55-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/55-960.webp"
                 }
@@ -944,6 +1164,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/56-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/56-720.webp"
                 },
                 {
                     "width": 960,
@@ -963,6 +1187,10 @@ const photoManifest = {
                     "file": "floating/57-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/57-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/57-960.webp"
                 }
@@ -980,6 +1208,10 @@ const photoManifest = {
                     "file": "floating/58-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "floating/58-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "floating/58-960.webp"
                 }
@@ -995,6 +1227,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "floating/59-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "floating/59-720.webp"
                 },
                 {
                     "width": 960,
@@ -1016,6 +1252,10 @@ const photoManifest = {
                     "file": "corners/01-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "corners/01-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "corners/01-960.webp"
                 }
@@ -1031,6 +1271,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "corners/02-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "corners/02-720.webp"
                 },
                 {
                     "width": 960,
@@ -1050,6 +1294,10 @@ const photoManifest = {
                     "file": "corners/03-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "corners/03-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "corners/03-960.webp"
                 }
@@ -1065,6 +1313,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "corners/04-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "corners/04-720.webp"
                 },
                 {
                     "width": 960,
@@ -1084,6 +1336,10 @@ const photoManifest = {
                     "file": "corners/05-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "corners/05-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "corners/05-960.webp"
                 }
@@ -1099,6 +1355,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "corners/06-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "corners/06-720.webp"
                 },
                 {
                     "width": 960,
@@ -1118,6 +1378,10 @@ const photoManifest = {
                     "file": "corners/07-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "corners/07-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "corners/07-960.webp"
                 }
@@ -1135,6 +1399,10 @@ const photoManifest = {
                     "file": "corners/08-480.webp"
                 },
                 {
+                    "width": 720,
+                    "file": "corners/08-720.webp"
+                },
+                {
                     "width": 960,
                     "file": "corners/08-960.webp"
                 }
@@ -1150,6 +1418,10 @@ const photoManifest = {
                 {
                     "width": 480,
                     "file": "corners/09-480.webp"
+                },
+                {
+                    "width": 720,
+                    "file": "corners/09-720.webp"
                 },
                 {
                     "width": 960,
