@@ -45,6 +45,10 @@ for (const file of data.homePhotoFiles) {
     if (!available.has(file)) errors.push('Missing featured photo: ' + file);
 }
 checkAsset(data.avatar?.file, 'Avatar');
+const fonts = [...read('index.html').matchAll(/url\('(fonts\/[^']+\.woff2)'\)/g)];
+if (fonts.length !== 3) errors.push('Expected three local font faces');
+for (const [, file] of fonts) checkAsset(file, 'Font');
+for (const family of ['ebgaramond', 'notoserifsc']) checkAsset(`fonts/${family}-OFL.txt`, 'Font license');
 const cover = read('index.html').match(/<meta\s+property="og:image"\s+content="([^"]+)"/i);
 checkAsset(cover?.[1], 'Share cover');
 if (errors.length) {
