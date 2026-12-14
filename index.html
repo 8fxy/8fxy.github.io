@@ -1,5 +1,79 @@
----
-layout: home
-title: My website
-subtitle: This is where I will tell my friends way too much about me
----
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VOOYA PHOTOGRAPHY portfolio by 無涯, focused on commercial spaces, urban corners, and everyday street life.">
+    <meta property="og:title" content="VOOYA PHOTOGRAPHY">
+    <meta property="og:description" content="Photography portfolio focused on commercial spaces, urban corners, and everyday street life.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="photos-optimized/corners/01.webp">
+    <title>VOOYA PHOTOGRAPHY</title>
+    <link rel="stylesheet" href="style.css?v=paired-rows">
+    <!-- fonts:start -->
+    <link rel="preload" href="fonts/EBGaramond.a47b126c5c8d.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        @font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('fonts/EBGaramond.a47b126c5c8d.woff2') format('woff2'); }
+        @font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url('fonts/EBGaramond-Italic.fdea26933f63.woff2') format('woff2'); }
+        @font-face { font-family: 'Noto Serif SC'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('fonts/NotoSerifSC.162a27719912.woff2') format('woff2'); }
+    </style>
+    <!-- fonts:end -->
+</head>
+<body>
+
+    <nav>
+        <button class="logo" type="button" aria-label="Show home section"><strong>VOOYA PHOTOGRAPHY</strong></button>
+        <div class="nav-links">
+            <button class="nav-item active" type="button" data-section="home" aria-current="page"><strong>Home</strong></button>
+            <button class="nav-item" type="button" data-section="projects" aria-current="false"><strong>Projects</strong></button>
+            <button class="nav-item" type="button" data-section="about" aria-current="false"><strong>About</strong></button>
+        </div>
+    </nav>
+
+    <section id="home" class="content-section active">
+       <div class="gallery" id="home-gallery"></div>
+    </section>
+
+    <section id="projects" class="content-section">
+  <div class="project-wrapper">
+    <div class="project-sidebar" id="project-sidebar"></div>
+    <div class="project-content" id="project-content"></div>
+  </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <div class="about-container">
+            <!-- 头像图片 -->
+            <div class="avatar-wrapper" id="avatar-wrapper"></div>
+            <h3>無涯</h3>
+            <p>传媒从业者，业余摄影师，现居上海。<br>长期关注商业空间、城市角落与街头日常。<br>
+            欢迎垂询合作。<br><br></p>
+            <h3>VOOYA</h3>
+            <p>Media professional and amateur photographer, based in Shanghai, China.<br>
+            I focus on commercial spaces, urban corners, and everyday street life.<br>
+            For collaborations and inquiries, please feel free to get in touch.</p>
+            <p class="contact-list">
+                Email: fxy312@126.com <br>
+                Instagram: @_fuxingyu <br>
+                RedNote: @vooyage <br>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 VOOYA VISION. POWERED BY GITHUB PAGES.
+    </footer>
+
+<!-- 图片灯箱 -->
+<dialog class="lightbox" id="lightbox" aria-label="Image preview">
+  <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+  <div class="lightbox-stage">
+    <img class="lightbox-img" id="lightbox-img" alt="">
+    <div class="lightbox-caption" id="lightbox-caption" aria-live="polite"></div>
+  </div>
+ </dialog>
+<script src="data.js?v=local-images"></script>
+<script src="photo-manifest.js?v=mobile-720"></script>
+<script src="main.js?v=mobile-720"></script>
+</body>
+</html>
