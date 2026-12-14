@@ -1,0 +1,140 @@
+{
+  "main": {
+    "id": "2a3b85bed79c5e43",
+    "type": "split",
+    "children": [
+      {
+        "id": "0122e8ccabb5c1e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6753872d1e232327",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2023-09-02-CentOS-7-PostgreSQL-10-数据库迁移.md",
+                "mode": "preview",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "edae4e138215b44f",
+    "type": "split",
+    "children": [
+      {
+        "id": "304cbde82e3a44e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dbfe2dac80b931ca",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "0870af6f84b22ce2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "11d00b1a41c10770",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f3564205887e38fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "f82f65b20f8d0b8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b63cf51aae3e4d1b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2023-09-02-CentOS-7-PostgreSQL-10-数据库迁移.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "canvas:新建白板": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "command-palette:打开命令面板": false,
+      "markdown-importer:打开 Markdown 格式转换器": false
+    }
+  },
+  "active": "6753872d1e232327",
+  "lastOpenFiles": [
+    "2022-08-09-Manjaro-安装-xrdp.md",
+    "2022-05-07-Manjaro-安装-Postgresql.md",
+    "2022-05-10-MacOS-移动硬盘盒选购指南.md",
+    "2023-09-02-CentOS-7-PostgreSQL-10-数据库迁移.md",
+    "2023-04-20-VMware-Player-虚拟机内-Docker-应用端口转发.md",
+    "未命名.md",
+    "未命名.canvas",
+    "2022-04-21-Elden-Ring-Task-Guide.md",
+    "2022-04-25-Obsidian笔记.md",
+    "2022-08-13-Linux-Clash-重启脚本.md",
+    "2023-01-31-GitBash-常用技巧.md",
+    "2022-09-15-Pandas-处理时间序列.md",
+    "看病记录.md",
+    "会议纪要.md",
+    "时间序列预测.md",
+    "2022-04-28-博客部署记录.md",
+    "2022-06-24-yaml-安全加载.md",
+    "2022-05-22-Manjaro-更新套餐.md",
+    "2022-07-01-VSCode 下载慢.md",
+    "2022-05-15-MacOS-v2rayU-启动失败的解决方法.md",
+    "2022-06-23-oh-my-zsh安装和配置.md",
+    "2022-06-25-Vim-tips.md"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "main": {
+    "id": "2a3b85bed79c5e43",
+    "type": "split",
+    "children": [
+      {
+        "id": "1079ed318ddedd56",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "2022-09-22-Docker-部署-postgresql.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "edae4e138215b44f",
+    "type": "split",
+    "children": [
+      {
+        "id": "304cbde82e3a44e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dbfe2dac80b931ca",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "0870af6f84b22ce2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f3564205887e38fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "f82f65b20f8d0b8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b63cf51aae3e4d1b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2022-09-22-Docker-部署-postgresql.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "1079ed318ddedd56",
+  "lastOpenFiles": [
+    "2022-09-22-Docker-部署-postgresql.md",
+    "2022-09-15-Pandas-处理时间序列.md",
+    "未命名.md",
+    "2022-07-01-VSCode 下载慢.md",
+    "2022-08-13-Clash-重启脚本.md",
+    "2022-06-23-oh-my-zsh安装和配置.md",
+    "2022-06-24-yaml-安全加载.md",
+    "2022-06-25-Vim-tips.md",
+    "2022-07-02-VSCode-摆脱鼠标.md",
+    "2022-08-09-Manjaro-安装-xrdp.md"
+  ]
+}
